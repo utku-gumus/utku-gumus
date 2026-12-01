@@ -4,7 +4,7 @@
 
 ### Economics Undergraduate | Quantitative Finance, Econometrics & Data Science
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/KENDI-LINKEDIN-ADIN/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utku-gumus-12634a326)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gumusutku5@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Turkey-1E293B?style=flat-square)](https://github.com/utku-gumus)
 
